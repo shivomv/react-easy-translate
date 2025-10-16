@@ -1,0 +1,40 @@
+{
+  "name": "react-easy-translate",
+  "version": "1.0.0",
+  "description": "Zero-setup React translation library with instant language switching",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "translation",
+    "i18n",
+    "localization",
+    "zero-setup",
+    "typescript"
+  ],
+  "author": "Shivom Verma",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shivomv/react-easy-translate.git"
+  },
+  "homepage": "https://github.com/shivomv/react-easy-translate#readme",
+  "bugs": {
+    "url": "https://github.com/shivomv/react-easy-translate/issues"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  }
+}
